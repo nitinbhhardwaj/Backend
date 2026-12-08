@@ -43,6 +43,6 @@ app.delete('/students/:id', async (req, res) => {
 });
 
 // Start Server
-app.listen(5000, () => {
-    console.log("Server Started on port 5000");
+app.listen(8000, () => {
+    console.log("Server Started on port 8000");
 });
