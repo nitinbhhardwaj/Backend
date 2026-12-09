@@ -1,2 +1,2 @@
-const greeting="Good Morning!";
-console.log("Hello",greeting);
+names="Ojas"
+console.log("Good Morning",names)
