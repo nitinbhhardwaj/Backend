@@ -6,7 +6,9 @@
 // }
 // greet();
 
-const mathOperations = require("./mathOperations");
-const {add,subtract,name} = mathOperations;
-console.log(mathOperations.add(20,30));
-mathOperations.name
+// const mathOperations = require("./mathOperations");
+// const {add,subtract,name} = mathOperations;
+// console.log(mathOperations.add(20,30));
+// mathOperations.name
+
+const {add,subtract,name} = require("./mathOperations");
