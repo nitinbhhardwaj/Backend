@@ -6,3 +6,6 @@
 
 document.getElementById("heading").textContent="This is a website";
 document.getElementById("myP").textContent="This is a paragraph";
+
+let age=25;
+price=25,55;
