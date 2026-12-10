@@ -8,4 +8,5 @@
 
 const mathOperations = require("./mathOperations");
 const {add,subtract,name} = mathOperations;
-console.log(add(20,30),name);
+console.log(mathOperations.add(20,30));
+mathOperations.name
