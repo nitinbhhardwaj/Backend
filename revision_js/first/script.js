@@ -4,4 +4,4 @@
 //This is a comment
 /* This is a multi line comment*/
 
-document.getElementById("heading").innerHTML="This is a website";
+document.getElementById("heading").textContent="This is a website";
