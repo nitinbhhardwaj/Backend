@@ -13,9 +13,9 @@ function subtract(a,b){
 // module.exports.luckNumber=luckNumber;
 
 module.exports={
-    add:add,
-    subtract:subtract,
-    name:name,
+    add,
+    subtract,
+    name,
     // luckNumber:luckNumber
 }
-console.log(module);
+// console.log(module);
