@@ -5,4 +5,4 @@
 /* This is a multi line comment*/
 
 document.getElementById("heading").textContent="This is a website";
-document.getElementById("myP")
+document.getElementById("myP").textContent="This is a paragraph";
