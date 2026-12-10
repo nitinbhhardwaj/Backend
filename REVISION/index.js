@@ -12,3 +12,4 @@
 // mathOperations.name
 
 const {add,subtract,name} = require("./mathOperations");
+console.log(add(30,40));
