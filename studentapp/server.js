@@ -4,4 +4,7 @@ const app=express();
 //read html file
 app.use(express.urlencoded({extended:true}));
 //connect to mongodb
-mongoose.connect("mongodb://127.00.1:27017/studentDB");
+mongoose.connect("mongodb://127.00.1:27017/studentDB")
+.then(()=>console.log("mongodb connection successful"))
+.catch((err)=>console.log(err));
+//
