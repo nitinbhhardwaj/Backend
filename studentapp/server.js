@@ -17,4 +17,4 @@ const studentSchema=new mongoose.Schema({
 //create model for student form
 const Student=mongoose.model("Student",studentSchema);
 //display html form
-
+const path=require("path");
