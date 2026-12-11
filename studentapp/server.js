@@ -8,3 +8,5 @@ mongoose.connect("mongodb://127.00.1:27017/studentDB")
 .then(()=>console.log("mongodb connection successful"))
 .catch((err)=>console.log(err));
 //create schema
+const studentSchema=new mongoose.Schema({
+    name:String,
