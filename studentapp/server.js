@@ -10,3 +10,7 @@ mongoose.connect("mongodb://127.00.1:27017/studentDB")
 //create schema
 const studentSchema=new mongoose.Schema({
     name:String,
+    email:String,
+    rollno:Number,
+    branch:String
+});
