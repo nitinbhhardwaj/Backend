@@ -19,4 +19,4 @@ const Student=mongoose.model("Student",studentSchema);
 //display html form
 const path=require("path");
 app.get("/",(req,res)=>{
-    res.sendFile
+    res.sendFile(path.join(__dirname,"index.html"));
