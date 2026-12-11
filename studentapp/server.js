@@ -14,4 +14,4 @@ const studentSchema=new mongoose.Schema({
     rollno:Number,
     branch:String
 });
-//create model
+//create model for student form
