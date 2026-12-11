@@ -18,3 +18,5 @@ const studentSchema=new mongoose.Schema({
 const Student=mongoose.model("Student",studentSchema);
 //display html form
 const path=require("path");
+app.get("/",(req,res)=>{
+    res.sendFile
