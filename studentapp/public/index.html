@@ -1,22 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Student Registration</title>
 </head>
 <body>
+
     <h2>Student Registration Form</h2>
-    <form action="" method="post">
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required><br><br>
 
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required><br><br>
+    <form action="/addStudent" method="POST">
 
-        <label for="age">Age:</label>
-        <input type="number" id="age" name="age" required><br><br>
+        Name:
+        <input type="text" name="name" required>
+        <br><br>
 
-        <input type="submit" value="Submit">
+        Email:
+        <input type="email" name="email" required>
+        <br><br>
+
+        Roll Number:
+        <input type="text" name="rollno" required>
+        <br><br>
+
+        Branch:
+        <input type="text" name="branch" required>
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
 </body>
 </html>
