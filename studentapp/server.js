@@ -15,3 +15,4 @@ const studentSchema=new mongoose.Schema({
     branch:String
 });
 //create model for student form
+const Student=mongoose.model("Student",studentSchema);
