@@ -43,7 +43,7 @@ app.post("/addStudent", async (req, res) => {
 
         res.send("Student data saved successfully");
     }
-     (err) {
+    catch (err) {
         res.send("Error saving student data");
         console.log(err);
     }
