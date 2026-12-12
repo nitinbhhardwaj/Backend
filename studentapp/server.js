@@ -33,7 +33,7 @@ app.get("/", (req, res) => {
 app.post("/addStudent", async (req, res) => {
     try {
         const student = new Student({
-
+            name: req.body.name,
             email: req.body.email,
             rollno: req.body.rollno,
             branch: req.body.branch
