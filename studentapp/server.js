@@ -47,7 +47,7 @@ app.post("/addStudent", async (req, res) => {
         res.send("Error saving student data");
         console.log(err);
     }
-})
+});
 
 // Start server
 app.listen(3000, () => {
