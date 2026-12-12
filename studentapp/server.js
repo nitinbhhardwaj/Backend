@@ -39,7 +39,7 @@ app.post("/addStudent", async (req, res) => {
             branch: req.body.branch
         });
 
-        
+        await student.save();
 
         res.send("Student data saved successfully");
     }
