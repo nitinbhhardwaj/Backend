@@ -36,7 +36,7 @@ app.post("/addStudent", async (req, res) => {
             name: req.body.name,
             email: req.body.email,
             
-            
+            branch: req.body.branch
         });
 
         await student.save();
