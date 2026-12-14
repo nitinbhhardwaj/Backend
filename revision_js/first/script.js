@@ -12,8 +12,15 @@
 // console.log(`He is ${age} years old and the price of the bag is ${price}`);
 
 
+// let age=25;
+// let gpa=10.0;
+// let price=10.99;
+// console.log(typeof(age));
+// console.log(`He is ${age} years old and he got ${gpa}gpa in second semester, he recently got a shirt for $${price}`);
+
+let names="Nitin";
 let age=25;
-let gpa=10.0;
-let price=10.99;
-console.log(typeof(age));
-console.log(`He is ${age} years old and he got ${gpa}gpa in second semester, he recently got a shirt for $${price}`);
+let isStudent=true;
+document.getElementById("p1").textContent=`My name is ${names}`;
+document.getElementById("p2").textContent=`I am ${age} years old`;
+document.getElementById("p3").textContent=`Is ${names} a student? ${isStudent}`;
