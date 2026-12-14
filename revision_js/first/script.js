@@ -12,3 +12,7 @@
 // console.log(`He is ${age} years old and the price of the bag is ${price}`);
 
 
+let age=25;
+let gpa=10.0;
+let price=10.99;
+console.log(`He is ${age} years old and he got ${gpa}gpa in second semester, he recently got a shirt for $${price}`);
