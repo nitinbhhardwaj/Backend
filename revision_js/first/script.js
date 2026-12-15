@@ -40,7 +40,7 @@
 //     document.getElementById("heading").textContent=`Welcome Mohd.${username}`;
 // }
 
-let age=window.prompt("Enter your age:");
+let age=window.prompt(Number("Enter your age:"));
 age=Number(age);
 age+=1;
-console.log(age);
+console.log(age,typeof age);
