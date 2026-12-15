@@ -40,7 +40,19 @@
 //     document.getElementById("heading").textContent=`Welcome Mohd.${username}`;
 // }
 
-let age=window.prompt(Number("Enter your age:"));
-age=Number(age);
-age+=1;
-console.log(age,typeof age);
+// let age=window.prompt(Number("Enter your age:"));
+// age=Number(age);
+// age+=1;
+// console.log(age,typeof age);
+
+x="nitin";
+y="nitin";
+z="nitin";
+
+x=Number(x);
+y=String(y);
+z=Boolean(z);
+
+console.log(x,typeof x);
+console.log(y,typeof y);
+console.log(z,typeof z);
