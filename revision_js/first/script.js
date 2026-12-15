@@ -25,5 +25,5 @@
 // document.getElementById("p2").textContent=`I am ${age} years old`;
 // document.getElementById("p3").textContent=`Is ${names} a student? ${isStudent}`;
 
-username=window.prompt("Enter your name:");
-console.log(`Hello ${username}`);
+// username=window.prompt("Enter your name:");
+// console.log(`Hello ${username}`);
