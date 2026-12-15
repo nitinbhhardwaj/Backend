@@ -25,7 +25,9 @@ const studentSchema = new mongoose.Schema({
 const Student = mongoose.model("Student", studentSchema);
 
 // Display HTML form
-app.use(express.static(path.join(__dirname, "public")));
+app.get("/", (req, res) => {
+    res.sendFile(path.join(__dirname,"public", "index.html"));
+});
 
 // Store student data
 app.post("/addStudent", async (req, res) => {
