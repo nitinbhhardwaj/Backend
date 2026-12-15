@@ -1,0 +1,15 @@
+#box{
+    height:200px;
+    width:200px;
+    border:1px solid black;
+    display:block;
+    text-align:center;
+}
+#counter{
+    
+}
+button{
+    background-color:aqua;
+    border:2px;
+    border-radius:2px;
+}
