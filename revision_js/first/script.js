@@ -28,8 +28,10 @@
 // username=window.prompt("Enter your name:");
 // console.log(`Hello ${username}`);
 
+// let username;
+// document.getElementById("submit").onclick=function(){
+//     username=document.getElementById("username").value;
+//     console.log(`${username}`);
+// }
+
 let username;
-document.getElementById("submit").onclick=function(){
-    username=document.getElementById("username").value;
-    console.log(`${username}`);
-}
