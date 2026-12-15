@@ -45,9 +45,9 @@
 // age+=1;
 // console.log(age,typeof age);
 
-x="nitin";
-y="nitin";
-z="nitin";
+let x="nitin";
+let y="nitin";
+let z="nitin";
 
 x=Number(x);
 y=String(y);
