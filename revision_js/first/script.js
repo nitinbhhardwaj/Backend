@@ -37,5 +37,5 @@
 let username;
 document.getElementById("submit").onclick=function(){
     username=document.getElementById("username").value;
-    document.getElementById("heading").textContent=`Welcome ${username}`;
+    document.getElementById("heading").textContent=`Welcome Mohd.${username}`;
 }
