@@ -34,8 +34,11 @@
 //     console.log(`${username}`);
 // }
 
-let username;
-document.getElementById("submit").onclick=function(){
-    username=document.getElementById("username").value;
-    document.getElementById("heading").textContent=`Welcome Mohd.${username}`;
-}
+// let username;
+// document.getElementById("submit").onclick=function(){
+//     username=document.getElementById("username").value;
+//     document.getElementById("heading").textContent=`Welcome Mohd.${username}`;
+// }
+
+let age=window.prompt("Enter your age:");
+console.log(age);
