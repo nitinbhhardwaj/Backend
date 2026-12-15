@@ -4,8 +4,7 @@
     font-size:10em;
 }
 
-button{
-    background-color:aqua;
-    border:2px;
-    border-radius:2px;
+btnContainer{
+    display:block;
+    text-align:center;
 }
